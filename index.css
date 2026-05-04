@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    background-color: #293241;
+    color: #EEEEEE
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    margin: 22px auto
+}
+
+button{
+    color: #EEEEEE;
+    background-color: #E56399;
+    border: solid 2px #EEEEEE;
+    padding: 10px 16px;
+    
+    
+}
+
+.panel-count{
+    border: solid 4px #EEEEEE;
+    padding: 12px 6px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
