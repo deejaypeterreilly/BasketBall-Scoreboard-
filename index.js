@@ -4,11 +4,6 @@ homeElCount = 0
 guestElCount = 0 
 homeEl.textContent = homeElCount
 guestEl.textContent = guestElCount
-s
-
-if (homeElCount > guestElCount){
-    
-}
 
 function restart () {
     homeElCount = 0
